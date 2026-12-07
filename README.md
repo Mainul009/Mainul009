@@ -1,6 +1,6 @@
 # Hi, I'm Mainul Islam Tasin 👋
 
-🎓 BSc Computing Systems Student @ Ulster University (2nd Year)
+🎓 BSc Computing Systems Student @ Ulster University (3rd Year)
 📍 High Wycombe, England, UK
 💻 Aspiring Software Developer | Open to Internships & Placements
 
